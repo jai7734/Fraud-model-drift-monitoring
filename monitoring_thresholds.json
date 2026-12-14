@@ -1,0 +1,21 @@
+{
+    "psi": {
+        "warning": 0.1,
+        "critical": 0.25
+    },
+    "prediction_drift": {
+        "ks_warning": 0.1,
+        "ks_critical": 0.2,
+        "fraud_rate_shift_warning": 0.002,
+        "fraud_rate_shift_critical": 0.005
+    },
+    "performance": {
+        "average_precision_relative_drop_warning": 0.2,
+        "average_precision_relative_drop_critical": 0.4,
+        "recall_drop_warning": 0.05,
+        "recall_drop_critical": 0.15
+    },
+    "decision_threshold": 0.9741792932289002,
+    "temporal_feature": "Time",
+    "temporal_feature_excluded_from_alerts": true
+}

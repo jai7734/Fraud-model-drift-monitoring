@@ -1,0 +1,3 @@
+batch,overall_status,feature_status,critical_features,warning_features,top_drifted_features,prediction_status,prediction_ks,predicted_fraud_rate,fraud_rate_shift,performance_status,average_precision,baseline_average_precision,ap_relative_drop,recall,baseline_recall,recall_drop,actual_fraud,transactions
+production_batch_1,CRITICAL,CRITICAL,4,13,"V1, V3, V28, V11, V25",CRITICAL,0.219032757755017,0.0099248613094262,0.0022655045549470005,NORMAL,0.5547297487766931,0.5547297487766931,0,0.875,0.875,0,56,42721
+production_batch_2,CRITICAL,CRITICAL,5,12,"V1, V3, V28, V11, V25",WARNING,0.1940230459052381,0.0093862646879827,0.0017269079335035008,NORMAL,0.3938432029491196,0.3938432029491196,0,0.75,0.75,0,52,42722

@@ -1,0 +1,58 @@
+{
+    "project": "Fraud Model Drift Monitoring",
+    "thresholds": {
+        "prediction_ks_warning": 0.1,
+        "prediction_ks_critical": 0.2,
+        "fraud_rate_shift_warning": 0.002,
+        "fraud_rate_shift_critical": 0.005,
+        "ap_relative_drop_warning": 0.2,
+        "ap_relative_drop_critical": 0.4,
+        "recall_drop_warning": 0.05,
+        "recall_drop_critical": 0.15
+    },
+    "alerts": [
+        {
+            "batch": "production_batch_1",
+            "overall_status": "CRITICAL",
+            "feature_status": "CRITICAL",
+            "critical_features": 4,
+            "warning_features": 13,
+            "top_drifted_features": "V1, V3, V28, V11, V25",
+            "prediction_status": "CRITICAL",
+            "prediction_ks": 0.219032757755017,
+            "predicted_fraud_rate": 0.0099248613094262,
+            "fraud_rate_shift": 0.0022655045549470005,
+            "performance_status": "NORMAL",
+            "average_precision": 0.5547297487766931,
+            "baseline_average_precision": 0.5547297487766931,
+            "ap_relative_drop": 0,
+            "recall": 0.875,
+            "baseline_recall": 0.875,
+            "recall_drop": 0,
+            "actual_fraud": 56,
+            "transactions": 42721
+        },
+        {
+            "batch": "production_batch_2",
+            "overall_status": "CRITICAL",
+            "feature_status": "CRITICAL",
+            "critical_features": 5,
+            "warning_features": 12,
+            "top_drifted_features": "V1, V3, V28, V11, V25",
+            "prediction_status": "WARNING",
+            "prediction_ks": 0.1940230459052381,
+            "predicted_fraud_rate": 0.0093862646879827,
+            "fraud_rate_shift": 0.0017269079335035008,
+            "performance_status": "NORMAL",
+            "average_precision": 0.3938432029491196,
+            "baseline_average_precision": 0.3938432029491196,
+            "ap_relative_drop": 0,
+            "recall": 0.75,
+            "baseline_recall": 0.75,
+            "recall_drop": 0,
+            "actual_fraud": 52,
+            "transactions": 42722
+        }
+    ],
+    "interpretation": "Drift alerts indicate distribution changes. They do not independently establish model performance failure."
+}
